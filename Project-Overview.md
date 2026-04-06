@@ -29,6 +29,6 @@ ApplicationX code will be hosted in in a repository at [TBD]
 
 
 ## Team project members:
-Amogh Sadhu
+ Amogh Sadhu 
 
-## Schedule Page
+## Schedule Page [click here](https://github.com/users/Amogh-Sadhu/projects/2)
