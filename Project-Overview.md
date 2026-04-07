@@ -11,7 +11,7 @@ The motivation of this project is to implement something which I have learned in
 
 
 ## Block diagram
-![alt](url)
+![alt](https://github.com/cu-ecen-aeld/final-project-Amogh-Sadhu/blob/main/Project%20overview.drawio.png)
 
 ## Target Build System
 This project is built using Yocto-project scarthgap release.
