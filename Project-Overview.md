@@ -31,13 +31,13 @@ The application will relay the information to the user(Other pc/laptop where you
 Reading ADC data via a custom driver
 
 ## Shared Material
-Driver and application app to modify from [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-Amogh-Sadhu)
+Driver and application application to modify from [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-Amogh-Sadhu)
 
 ## Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+
+ApplicationX code and yocto repository will be hosted in in a repository at [here](https://github.com/cu-ecen-aeld/final-project-Amogh-Sadhu)
 
 
 ## Team project members:
